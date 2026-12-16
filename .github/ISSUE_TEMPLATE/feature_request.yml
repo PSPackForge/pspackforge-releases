@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest a new capability or workflow improvement for PSPackForge
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the App
+      options:
+        - Catalog & Feeds
+        - Downloads & Connectors
+        - Staging & Archive Extraction
+        - Workshop & Packaging
+        - PS5 Console & Storage
+        - Payloads & Jailbreak Host
+        - File Manager / Viewer / Editor
+        - Settings & UI
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or problem would this improve?
+      description: Explain what you are trying to accomplish and how it works today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe how you would like this feature to work in PSPackForge.
+    validations:
+      required: true

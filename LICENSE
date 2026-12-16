@@ -1,0 +1,35 @@
+PSPackForge Proprietary License & End-User Notice
+
+Copyright (c) 2026 PSPackForge. All rights reserved.
+Website: https://pspackforge.com
+
+1. Ownership & Reservation of Rights
+PSPackForge, its compiled binaries, documentation, artwork, branding, and
+associated assets ("Software") are the proprietary property of PSPackForge.
+All rights not expressly granted below are reserved.
+
+2. Permitted Personal Use
+Subject to the restrictions in Section 3, you are permitted to download and run
+unmodified official releases of PSPackForge obtained from https://pspackforge.com
+solely for your own personal, non-commercial use on hardware you own or control.
+
+3. Restrictions
+Without the express prior written permission of PSPackForge, you may NOT:
+  a) Reverse engineer, decompile, disassemble, or attempt to extract the source
+     code of the Software, except where explicitly permitted by applicable law;
+  b) Distribute, re-host, mirror, or publish modified or unmodified copies of
+     PSPackForge binaries; or
+  c) Use PSPackForge, its documentation, or its branding for any commercial
+     product, paid service, bundling, or monetization.
+
+4. Feedback & Issue Submissions
+By submitting bug reports, feature suggestions, or feedback to PSPackForge, you
+grant PSPackForge a perpetual, worldwide, royalty-free, irrevocable license to
+use and incorporate your suggestions into the Software without obligation.
+
+5. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE AND DOCUMENTATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO
+EVENT SHALL PSPACKFORGE BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.

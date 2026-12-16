@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Downloads
+    url: https://pspackforge.com
+    about: Download official macOS, Windows, and Linux installers for PSPackForge.
+  - name: Direct Email Support
+    url: mailto:support@pspackforge.com
+    about: Reach PSPackForge support privately for sensitive questions (never post passwords or cookies publicly).
