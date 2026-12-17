@@ -109,4 +109,4 @@ PSPackForge does not host, bundle, or distribute copyrighted game files. It is b
 
 ## Copyright
 
-© 2026 **PSPackForge** ([pspackforge.com](https://pspackforge.com)). All rights reserved. See [`LICENSE`](LICENSE) for end-user license and distribution terms.
+© 2026 **PSPackForge** ([pspackforge.com](https://pspackforge.com)). All rights reserved. Developed and published by **[Enyutech LLC](https://enyutech.com)**. See [`LICENSE`](LICENSE) for end-user license and distribution terms.
