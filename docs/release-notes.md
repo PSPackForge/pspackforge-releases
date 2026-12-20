@@ -4,6 +4,28 @@ User-facing release highlights and improvements for **PSPackForge**.
 
 ---
 
+## [0.3.0] — 2026-12-20
+
+### Added
+- **Installed Games & Homebrew View (`PS5 Console → Installed Apps`)**: Browse all installed PS5/PS4 games, external USB titles, emulator homescreen shortcuts (**PSXS5**, **PS5SX2**, **RPCS3-5 / PS5SX3**), and ShadowMount+ staged apps with resolved titles, artwork, quick filters (`All Titles`, `Games`, `Homebrew`, `Shortcuts & Symlinks`, `ShadowMount Staged`, and `Leftovers & Saves`), one-click console uninstalls, and safe cleanup of uninstalled M.2/USB stub folders with **Save Data Protection** (`/user/home/*/savedata*` is never deleted automatically).
+- **Bundled Offline PlayStation Title ID Database (72,500+ Titles)**: Ships with a built-in, compressed local database of PS5 (`PPSA*`), PS4 (`CUSA*`), and homebrew Title IDs so **Installed Apps** and **File Manager** resolve game names instantaneously even when completely offline or on air-gapped networks, with automatic 7-day background updates and a one-click **Offline DB · Sync** button when online.
+- **PS5 Rest Mode Detection & Wake-on-LAN (`DDP · UDP 9302`)**: Detects when your PS5 is in **Rest Mode** in **Console Services** and the **Sidebar**, adds one-click **Wake PS5** over LAN, and includes a **Wake Setup** modal supporting both **Pair via PIN (`TCP 9295`, Recommended)**—automatically probing your PS5 user profiles via **PSPF Helper** into a simple dropdown so you only enter the on-screen 8-digit PIN (or paste Base64 / `OffAct` hex IDs manually)—and manual `user-credential` token entry per saved console.
+- **Redesigned Console Services, Helper Queue & Pop-Out Windows**: Replaced wrapped status pills in **Console & Storage** with a clean **Console Services** card (with one-click **Update** when your PS5 runs an older helper build, automatic Autoload slot migration from legacy `0.2.0` installs, and confirmation-guarded **Rest Mode / Reboot / Power Off** controls), a live **Helper Background Jobs** monitor supporting per-job **Cancel**, **Clear Done**, and a standalone, always-on-top-capable **Pop-Out Window** (automatically hiding duplicate global progress bars while popped out and restoring them if closed mid-transfer), plus a pinnable **Jailbreak Host** pop-out window for monitoring DNS/HTTP requests while working in other tabs (closing the main window while a pop-out is open hides it so **Main App** can restore it anytime, and closing the last pop-out exits cleanly).
+- **File Manager Title Uninstall**: Right-click, open `⋯`, or click **Uninstall** on any recognized Title ID (`PPSA*` / `CUSA*`) file or folder in **File Manager** to cleanly uninstall the title from your PS5 via **PSPF Helper** (with an option to delete the staged files too).
+
+### Improved
+- **PSPF Helper `v0.3.0` Upgrade**: Upgraded the PS5 helper daemon to a multi-threaded HTTP worker pool with tighter I/O timeouts, cache-safe job polling, on-console `/storage` probing, `sceAppInstUtilAppUnInstall` support, mid-operation cancellation for copy/delete/checksum jobs, graceful self-shutdown for seamless future updates, and clean `sceSystemStateMgr` power control.
+
+### Fixed
+- **File Manager Menu Alignment & Staged Game Filtering**: Fixed the **New**, **Upload**, and **Options** dropdown menus in **File Manager** so they no longer clip behind the Sidebar when toolbar buttons wrap, and ensured retail PS5/PS4 games staged in ShadowMount+ folders stay categorized under **Games** (while remaining accessible under **ShadowMount Staged**).
+- **Formatted Markdown in What's New**: The **What's New** dialog in PSPackForge (and the **What's New** section on `pspackforge.com`) now renders **bold** emphasis, *italics*, `inline code` badges, and clickable external links cleanly—and the website balances long feature summaries with a wide spotlight card and expandable descriptions.
+- **One-Click Bundled PSPF Helper Deploy in Release Installers**: Fixed resource path resolution in packaged macOS, Windows, and Linux builds so **Deploy**, **Install PM**, and **Update** automatically extract and push the bundled `PSPackForge-Helper.elf` instead of asking you to browse for an `.elf` file manually.
+- **Live Helper Background Jobs & Reliable Cancel**: The **Helper Background Jobs** panel updates live with inline progress while copy, delete, checksum, or download tasks run and flips immediately to **Done** or **Cancelled** upon completion; **Cancel** interrupts active on-console copy, delete, and checksum jobs and removes partial destination files (with **Console Services** prompting to update older `v0.3.0` helper builds lacking `"jobs-cancel-fs"`).
+- **Installed Apps Name Resolution, Symlinks & Open-Source Lookup**: Fixed **Installed Apps** so games, external USB titles, symlinked homebrew folders, and emulator homescreen tiles display their actual titles and icons instead of Title IDs, and added **RecompStore**, **ProsperoPatches / ORBISPatches**, and **SerialStation** fallbacks for any remaining unresolved titles or missing cover art.
+- **Instant Free Space Update & Fast Sleep Sync**: Switching between Internal SSD, M.2 SSD, and USB drives in **Console & Storage** updates the ShadowMount+ free-space readout immediately without needing to re-run **Connect & Test FTP**, and Console Services quickly detects when the PS5 finishes entering Rest Mode or shutting down.
+
+---
+
 ## [0.2.0] — 2026-12-19
 
 ### Fixed

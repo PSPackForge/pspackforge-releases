@@ -47,6 +47,7 @@ Resolution works across three layers in priority order:
 | **SHA-256 Checksum & Local Compare** | Context menu / `⋯` menu / **Get Info → Verify SHA-256** | `ftp_compute_checksum` | Streams the remote file over FTP to compute `SHA-256` (with a confirmation prompt for files over `250 MiB`), copyable hash output, and **Compare with Local File...** verification; structured with `source: "ftp-stream" \| "ps5-elf"` for the upcoming v0.2.0 PS5 `.elf` helper |
 | **Keyboard Shortcuts** | Active File Manager view | — | `Cmd/Ctrl+A` Select All · `Cmd/Ctrl+C` Copy · `Cmd/Ctrl+X` Cut · `Cmd/Ctrl+V` Paste · `F2` Rename · `Delete/Backspace` Delete · `Esc` Clear selection |
 | **Delete** | Row Trash icon (with confirmation modal) | `ftp_delete_remote` | Closes the modal immediately on confirm, emits `ftp:delete_progress` to a non-blocking global banner (live removed-item count for recursive folders, active bar for single files), and auto-refreshes directory + PS5 storage capacity |
+| **Uninstall Title** | **Uninstall** button / `⋯` / context menu on Title ID entries | `ps5_helper_uninstall_title` | Sends `POST /uninstall` to PSPF Helper (`:7773`) to uninstall the PS5/PS4 title via `sceAppInstUtilAppUnInstall`, with an optional checkbox to also delete the staged file or folder |
 | **Install `.pkg`** | **Install** button on `.pkg` rows | `shadowmount_install_pkg` | Triggers ShadowMount+ package install directly on the PS5 |
 
 ### Protected System Paths

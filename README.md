@@ -87,7 +87,7 @@ Cross-platform release builds for **macOS (Apple Silicon `aarch64-apple-darwin` 
 
 ## Credits
 
-PSPackForge integrates with open standards and community tooling built by:
+PSPackForge is an independent, clean-room implementation written from scratch that interoperates with public protocols, HTTP/JSON feeds, and factual Title ID databases built by:
 
 - **BlackBox** by D3ATHLY — [github.com/D3ATHLY/blackbox](https://github.com/D3ATHLY/blackbox) — Automated PS5/PS4 catalog feed (`catalogue-v2.json`)
 - **Overdrive** by MyLuxy — [github.com/MyLuxy/overdrive](https://github.com/MyLuxy/overdrive) — Open-source PS5/PS4 game catalog feed & `64 KiB` exFAT packaging layout
@@ -96,10 +96,18 @@ PSPackForge integrates with open standards and community tooling built by:
 - **ShadowMount+** by Drakmor & PS5 Homebrew Community — [github.com/drakmor](https://github.com/drakmor) — Background auto-mounter & HTTP/JSON package install API
 - **PS5 Payload Manager** by itsPLK — [github.com/itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) — Payload dashboard, process control & boot autoloader HTTP API (`pldmgr.elf`, port `8084`)
 - **PS5 WebKit Autoloader** by itsPLK — [github.com/itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) — Offline WebKit exploit & homescreen autoloader (PS5 `3.00–13.60`)
+- **nanoDNS** by Drakmor — [github.com/drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) — On-console DNS Sony update blocker restoring safe internet access (`127.0.0.1`)
 - **elfldr & PS5 Payload SDK** by John Törnblom / ps5-payload-dev — [github.com/ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) — ELF payload loader (port `9021`) & open-source PS5 Payload SDK
 - **zftpd** by seregonwar — [github.com/seregonwar/zftpd](https://github.com/seregonwar/zftpd) — PS5 FTP server payload (default port `2120`)
 - **ftpsrv** by ps5-payload-dev — [github.com/ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) — PS5 Payload SDK FTP server (default port `2121`)
 - **etaHEN** by etaHEN Team — [github.com/etaHEN/etaHEN](https://github.com/etaHEN/etaHEN) — PS5 homebrew enabler & integrated FTP server (port `1337`)
+- **PlayStation-Titles** by andshrew — [github.com/andshrew/PlayStation-Titles](https://github.com/andshrew/PlayStation-Titles) — MIT-licensed PS5 & PS4 Title ID database (`72,000+` `PPSA`/`CUSA` mappings) powering offline & online title resolution
+- **RecompStore** by RecompStore Community — [recompstore.com](https://recompstore.com) — PS5 homebrew Title ID registry & icon metadata API (`recompstore.com/api/ids.php`)
+- **ProsperoPatches & ORBISPatches** by 0x199 & PS5/PS4 Patch Community — [prosperopatches.com](https://prosperopatches.com) — Public PS5 (`PPSA`) & PS4 (`CUSA`) Title ID, patch metadata, and cover art lookup
+- **SerialStation** — [serialstation.com](https://serialstation.com) — PlayStation Title ID & release metadata database fallback (`/v1/title-ids`)
+- **chiaki-ng (DDP Wake Protocol)** by thestr4ng3r & streetpea — [github.com/streetpea/chiaki-ng](https://github.com/streetpea/chiaki-ng) — Open-source PS5 DDP Rest Mode discovery (`UDP 9302`) & PIN pairing protocol reference
+
+PSPackForge does not incorporate or link third-party copyleft source code.
 
 ## Disclaimer
 
@@ -107,6 +115,6 @@ PSPackForge does not host, bundle, or distribute copyrighted game files. It is b
 
 ## License & Copyright
 
-© 2026 **PSPackForge** ([pspackforge.com](https://pspackforge.com)). All rights reserved. Developed and published by **[Enyutech LLC](https://enyutech.com)**.
+© 2026 [PSPackForge](https://pspackforge.com/) · [Enyutech LLC](https://enyutech.com/). All rights reserved.
 
 PSPackForge is **Source-Available** under [`LICENSE`](LICENSE): you may view the code, build/run it for personal non-commercial use and testing, and submit pull requests back to this repository. **You may not distribute forks, reuse any part of the codebase, or use it in any commercial product without prior written permission from PSPackForge and proper attribution.**
