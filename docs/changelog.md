@@ -4,6 +4,14 @@ All notable features and capabilities included in **PSPackForge**.
 
 ---
 
+## [0.4.2] — 2026-12-23
+
+### Changed
+- **Replaced Experimental Kraken / Inkjet Host with Clean-Room `BreadJS/elnino` (`payload_server.rs`, `jailbreak_host.rs`, `lib.rs`, `Cargo.toml`, `transport.ts`, `tauriBridge.ts`, `JailbreakHostView.tsx`, `JailbreakHostWindow.tsx`, `HelpView.tsx`, `AboutModal.tsx`)**: Removed `PayloadServerRuntime`, `lzma-rust`, `PayloadServerHostSection.tsx`, and experimental Inkjet beacon/probe/Auto-HEN endpoints; added `extract_elnino_zipball_assets`, `parse_elnino_firmware_status` (dynamically reading supported & WIP firmwares from `BreadJS/elnino`'s `README.md` and `src/firmware/supported.js` on sync so `14.20` support updates automatically without an app update), `jailbreak_elnino_sync`, and an `autoPushPayloadManager` watcher that automatically sends `payloads/pldmgr*.elf` to `elfldr (:9021)` after ElNino fetches `/elfldr.elf`; allowed `breadjs.github.io` in `is_allowed_guide_domain`; and updated credits and documentation.
+- **Default `zftpd` (`:2120`) Preset & Auto-Push (`models.rs`, `transport.ts`, `useAppStore.ts`, `ConsoleSwitcher.tsx`, `ConsoleView.tsx`, `SettingsView.tsx`, `payload_server.rs`, `jailbreak_host.rs`, `JailbreakHostView.tsx`, `JailbreakHostWindow.tsx`)**: Reordered `FTP_PORT_PRESETS` and default profile ports to `zftpd` (`2120`) first, and added `autoPushZftpd` (enabled by default) with `ensure_zftpd_elf` (`seregonwar/zftpd` `zftpd-ps5-*.elf`) and automatic push after **ElNino** or **WebKit Autoloader** brings up `elfldr` / Payload Manager.
+
+---
+
 ## [0.4.1] — 2026-12-23
 
 ### Improved

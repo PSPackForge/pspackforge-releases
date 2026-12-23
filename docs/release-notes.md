@@ -4,6 +4,14 @@ User-facing release highlights and improvements for **PSPackForge**.
 
 ---
 
+## [0.4.2] — 2026-12-23
+
+### Improved
+- **ElNino Host (`PS5 14.00, 14.10, 14.20, 14.22 & 14.23`)**: Replaced the experimental Kraken / Inkjet host with **ElNino** (`BreadJS/elnino`) for automatic PS5 User's Guide jailbreaking and `elfldr` startup (`:9021`), with an option to automatically push **Payload Manager** (`pldmgr`) once `elfldr` is ready. New upstream firmware support is detected automatically whenever you click **Sync ElNino** inside the app—no PSPackForge update required.
+- **Default `zftpd` (`:2120`) & Auto-Push FTP**: Set **`zftpd` (`2120`)** as the default FTP port for new PS5 profiles (listed first in FTP port presets and Settings) and enabled **Auto-push `zftpd` (`:2120`)** by default for both **WebKit Autoloader** and **ElNino** so FTP is ready automatically after jailbreaking.
+
+---
+
 ## [0.4.1] — 2026-12-23
 
 ### Improved

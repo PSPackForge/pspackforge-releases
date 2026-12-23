@@ -96,7 +96,7 @@ PSPackForge is an independent, clean-room implementation written from scratch th
 - **ShadowMount+** by Drakmor & PS5 Homebrew Community — [github.com/drakmor](https://github.com/drakmor) — Background auto-mounter & HTTP/JSON package install API
 - **PS5 Payload Manager** by itsPLK — [github.com/itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) — Payload dashboard, process control & boot autoloader HTTP API (`pldmgr.elf`, port `8084`)
 - **PS5 WebKit Autoloader** by itsPLK — [github.com/itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) — Offline WebKit exploit & homescreen autoloader (PS5 `3.00–13.60`)
-- **PS5-Kraken-Jailbreak** by MotoSquid — [github.com/MotoSquid/PS5-Kraken-Jailbreak](https://github.com/MotoSquid/PS5-Kraken-Jailbreak) — Upstream Kraken / Inkjet User's Guide exploit bundle synced by PSPackForge's clean-room Rust host (PS5 `14.00–14.10`)
+- **ElNino** by BreadJS, Ascend & GK1899 — [github.com/BreadJS/elnino](https://github.com/BreadJS/elnino) — Upstream PS5 WebKit exploit chain (`14.00`, `14.10`, `14.20`, `14.22`, `14.23`) synced at runtime by PSPackForge's clean-room Rust host
 - **nanoDNS** by Drakmor — [github.com/drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) — On-console DNS Sony update blocker restoring safe internet access (`127.0.0.1`)
 - **elfldr & PS5 Payload SDK** by John Törnblom / ps5-payload-dev — [github.com/ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) — ELF payload loader (port `9021`) & open-source PS5 Payload SDK
 - **zftpd** by seregonwar — [github.com/seregonwar/zftpd](https://github.com/seregonwar/zftpd) — PS5 FTP server payload (default port `2120`)
