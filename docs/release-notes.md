@@ -4,6 +4,13 @@ User-facing release highlights and improvements for **PSPackForge**.
 
 ---
 
+## [0.4.1] — 2026-12-23
+
+### Improved
+- **Faster, Lighter Seasonal Celebrations**: The **Christmas**, **New Year's**, and **Independence Day** greeting banners and illustrations now fade out quickly after `3.2s–4.5s`, while the falling snow and fireworks gently dim to `45%` ambient opacity and conclude at `14s` so the app remains crisp and easy to read underneath.
+
+---
+
 ## [0.4.0] — 2026-12-22
 
 ### Added

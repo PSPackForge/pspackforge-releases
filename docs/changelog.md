@@ -4,6 +4,13 @@ All notable features and capabilities included in **PSPackForge**.
 
 ---
 
+## [0.4.1] — 2026-12-23
+
+### Improved
+- **Seasonal Overlay Pacing & Ambient Lightening (`SeasonalFireworks.tsx`, `SeasonalSnowfall.tsx`)**: Added a dedicated `bannerOpacity` fade (`BANNER_FADE_START_MS = 3200` to `BANNER_FADE_END_MS = 4500`) for the **Christmas**, **New Year's**, and **Independence Day** text/illustration layers, lowered the overall canvas opacity to `AMBIENT_OPACITY = 0.45` between `3.8s` and `5.0s` so the underlying UI stays crisp and readable, and shortened the total celebration duration from `20s` to `14s` (`FADE_END_MS = 14000`).
+
+---
+
 ## [0.4.0] — 2026-12-22
 
 ### Added
