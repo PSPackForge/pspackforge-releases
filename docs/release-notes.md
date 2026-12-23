@@ -4,6 +4,23 @@ User-facing release highlights and improvements for **PSPackForge**.
 
 ---
 
+## [0.4.0] — 2026-12-22
+
+### Added
+- **Kraken / Inkjet Host (`14.00–14.10`)**: Switch **Jailbreak Host** (main tab or pop-out window) between **WebKit Autoloader (3.00–13.60)** and **Kraken / Inkjet (14.00–14.10)** with one-click automatic updates, mode-specific controls, built-in Sony update blocking, live PS5 console & HEN health status, one-click **Load HEN** (with optional Kstuff), **Reset ShellUI**, and automatic `nanoDNS` IPv6 leak protection.
+- **Seasonal Holiday Themes**: Automatically refreshes the in-app logo, Dock/Taskbar app icon, subtle Light/Dark accent tinting (top accent bar, sidebar glow, and active navigation highlight), and a brief launch celebration across 13 holidays throughout the year — including **Christmas** (snowfall, snowbank & festive tree), **New Year's** (neon dynamic year & abundant fireworks finale), **Independence Day** (red, white & blue fireworks), **Halloween** (bats, pumpkins & spooky icon), **Thanksgiving** & **Autumn** (falling maple leaves), **Valentine's Day** (hearts), **St. Patrick's Day** (shamrocks & gold), and respectful star accents for **MLK Jr. Day**, **Presidents' Day**, **Memorial Day**, **Labor Day**, and **Veterans Day** — with a single toggle in **Settings → General & Updates** to turn them off anytime.
+- **Native System Menu — Check for Updates & Upgraded About / What's New Dialogs**: Added **Check for Updates…** directly to the native system menu (**PSPackForge → Check for Updates…** on macOS, **Help → Check for Updates…** on Windows & Linux), connected **About PSPackForge** to PSPackForge's redesigned About dialog featuring build number & date, author & publisher details, clickable link cards (`pspackforge.com`, `Enyutech LLC`, and GitHub), quick **Check for Updates** / **What's New** buttons, and community credits, and refreshed **What's New** with a Headline Feature spotlight and compact release selector.
+
+### Improved
+- **Resizable, Full-Parity Dual-Pane File Manager**: Upgraded the Dual-Pane **Destination Pane** to match the primary pane with checkboxes, `Shift+Click` ranges, **Select All**, `← Copy` / `← Move`, **Copy / Cut / Paste**, **Download**, **To Staging**, **Permissions**, **Delete**, right-click context menu, row-level drag-and-drop, and a draggable width splitter (`25%–75%`) remembered automatically across sessions.
+- **PSPF Helper `v0.4.0`**: Hardened on-console file copy to skip read-only mount root creation (`/` and `/mnt`), enforce writable modes, safely handle symlinks, remove partial destination files on error, and guard against overlapping duplicate copy jobs to the same destination (`409 Conflict`).
+
+### Fixed
+- **Eliminated Startup Delay & Freeze While Loading Catalog**: Fixed a startup freeze while loading large game catalogs and cleaned up the **All Providers** filter list so switching tabs and browsing remain responsive from the moment the app opens.
+- **File Manager Cross-Drive Multi-File Moves & Progress Accuracy**: Fixed moving multiple files or folders between internal and external PS5 drives so files transfer reliably with live progress and never leave partial files behind, refreshed both panes automatically after every copied or moved item, prevented hovering the Destination Pane from hijacking the left pane, and cleaned up duplicate filenames in the transfer banner.
+
+---
+
 ## [0.3.0] — 2026-12-20
 
 ### Added
