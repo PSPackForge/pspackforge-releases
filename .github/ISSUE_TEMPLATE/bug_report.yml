@@ -1,13 +1,29 @@
 name: Bug Report
 description: Report a bug or unexpected behavior in PSPackForge
 title: "[Bug]: "
-labels: ["bug"]
+labels: ["type: bug", "status: needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for reporting an issue! Tip: you can click **Send Feedback / Report Bug** inside PSPackForge and use **Copy Diagnostics** to grab your sanitized environment details and recent logs.
         **Never paste passwords, session cookies, or private personal info.**
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the App
+      options:
+        - Catalog & Feeds
+        - Downloads & Connectors
+        - Staging & Archive Extraction
+        - Workshop & Packaging
+        - PS5 / PS4 Console, Helper & Storage
+        - Payloads & Jailbreak Host
+        - File Manager / Viewer / Editor
+        - Settings & UI
+        - Other
+    validations:
+      required: true
   - type: dropdown
     id: platform
     attributes:
@@ -23,14 +39,14 @@ body:
     id: app_version
     attributes:
       label: PSPackForge Version
-      placeholder: "e.g. 0.1.0"
+      placeholder: "e.g. 0.5.0"
     validations:
       required: true
   - type: input
     id: ps5_setup
     attributes:
-      label: PS5 Firmware & Tools (if applicable)
-      placeholder: "e.g. PS5 7.61, ftpsrv 2121, ShadowMount+, Payload Manager 8084"
+      label: PS5 / PS4 Firmware & Tools (if applicable)
+      placeholder: "e.g. PS5 7.61 (zftpd 2120, PSPF Helper 7773) or PS4 11.00 (GoldHEN, RPI 12800)"
   - type: textarea
     id: description
     attributes:

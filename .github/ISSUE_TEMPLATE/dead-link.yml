@@ -1,0 +1,87 @@
+name: Dead or Fake Mirror Report
+description: Report a dead, removed, or ad-redirecting catalog mirror link (never include cookies or personal data)
+title: "[Dead Link]: "
+labels: ["dead-link", "area: catalog"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep catalog mirrors accurate!
+        **Privacy reminder:** Never paste passwords, session cookies, auth tokens, or local IP addresses.
+  - type: input
+    id: title_id
+    attributes:
+      label: Title ID
+      placeholder: "e.g. PPSA01234 or CUSA00001"
+    validations:
+      required: true
+  - type: input
+    id: game_title
+    attributes:
+      label: Game / App Title
+      placeholder: "e.g. Example Title"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: "e.g. PS5 or PS4"
+  - type: input
+    id: catalog_source
+    attributes:
+      label: Catalog Source
+      placeholder: "e.g. BlackBox, Overdrive, Pegasus-DL, Jobee'sLair"
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Mirror Provider
+      placeholder: "e.g. Archive.org, 1Fichier, Vikingfile, AkiraBox"
+    validations:
+      required: true
+  - type: input
+    id: filename
+    attributes:
+      label: Release Filename
+      placeholder: "e.g. PPSA14002_Game.ffpfsc"
+  - type: input
+    id: format_size
+    attributes:
+      label: Format & Size
+      placeholder: "e.g. FFPFSC · 119.3 GB"
+  - type: input
+    id: mirror_url
+    attributes:
+      label: Sanitized Mirror URL
+      description: Strip any `?token=`, `?sig=`, or personal query parameters before submitting.
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Issue Type
+      options:
+        - Dead / removed
+        - Ad redirect / fake buttons
+        - Wrong or fake file
+        - Login / region blocked
+    validations:
+      required: true
+  - type: input
+    id: http_status
+    attributes:
+      label: Detected HTTP Status (if shown)
+      placeholder: "e.g. HTTP 404, HTTP 403, or N/A"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes (Optional)
+      placeholder: "Short description of what happened when opening or downloading the mirror..."
+  - type: input
+    id: app_version
+    attributes:
+      label: PSPackForge Version
+      placeholder: "e.g. 0.5.0"

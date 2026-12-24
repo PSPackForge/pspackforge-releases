@@ -1,7 +1,7 @@
 name: Feature Request
 description: Suggest a new capability or workflow improvement for PSPackForge
 title: "[Feature]: "
-labels: ["enhancement"]
+labels: ["type: feature", "status: needs-triage"]
 body:
   - type: dropdown
     id: area
@@ -12,7 +12,7 @@ body:
         - Downloads & Connectors
         - Staging & Archive Extraction
         - Workshop & Packaging
-        - PS5 Console & Storage
+        - PS5 / PS4 Console, Helper & Storage
         - Payloads & Jailbreak Host
         - File Manager / Viewer / Editor
         - Settings & UI
