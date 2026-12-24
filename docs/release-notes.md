@@ -4,6 +4,28 @@ User-facing release highlights and improvements for **PSPackForge**.
 
 ---
 
+## [0.5.0] — 2026-12-24
+
+### Added
+- **PS4 Console Support (GoldHEN, RPI, BinLoader, klog, WebKitty, PS4 `nanoDNS` & Wake-on-LAN)**: Select **PS4** or **PS5** when adding or editing any console profile to unlock PS4-native **Stream & Install** and title uninstalls via **Remote Package Installer (`:12800`)**, **GoldHEN BinLoader (`:9090` / `:9020`)** `.bin`/`.elf` payload injection, live **GoldHEN `klog` (`:3232`)** kernel log reading, **PS4 Rest Mode / Wake-on-LAN (`UDP 987`) & PIN Pairing (`:9295`)**, and a new **WebKitty (PS4 4.50–14.04)** mode inside **Jailbreak Host** (main tab & pop-out window) with 1-click `Disable Updates` / `PS4-Websrv` / `PS4 Helper (:7773)` / `nanoDNS (PS4)` BinLoader actions, `/data/websrv/` FTP deployment, `/cache.html` offline caching, and Sony update blocking alongside generalized PS4/PS5 console UI labels.
+- **PS4 Helper Daemon (`PSPackForge-Helper-PS4.elf`)**: Added full **PSPF Helper (`:7773`)** support for jailbroken PS4 consoles—deployable with one click via GoldHEN BinLoader (`:9090`) for fast background copy, delete, SHA-256 verification, storage inspection, Wake-on-LAN account lookup, power control, title uninstalls, and a built-in **RPI (`:12800`)** server that automatically yields and falls back to any existing RPI app or payload already installed.
+- **PS4 FPKG Collection Catalog Feed**: Added the **PS4 FPKG Collection** (`M3hmetSa1t/pegasus-ps4-collection-catalog`) feed with **860+ English PS4 FPKG titles** directly into the default Pegasus-DL catalog sources.
+- **Live Mirror Availability Checks**: Opening a game details dialog now checks direct mirrors (including Archive.org with your connected account) and flags removed or unavailable links with clear **Available**, **Sign-in Required**, or **Unavailable** badges before you start a download.
+- **In-App PS4 Help Guide & Direct GitHub Issue Reporting**: Added a dedicated **PS4 Setup & Helper** guide in **Help & How-To** (covering GoldHEN, PS4 Helper + built-in RPI, WebKitty, `klog` pop-out, and Wake-on-LAN PIN pairing) and an **Open on GitHub** button in the Feedback dialog that pre-fills bug/feature forms with sanitized diagnostics.
+- **Mirror Flagging, Smart Reliability Sorting & Community-Confirmed Auto-Hiding**: Flag dead, fake, or ad-heavy mirrors directly inside any game details dialog (saved locally on your device with zero background telemetry), automatically sort working direct mirrors above external-host/unavailable/flagged links, submit sanitized dead-link reports or **Confirm (+1) on GitHub**, and automatically warn on or hide confirmed broken mirrors via hourly-synced **Community Mirror Advisories** (with one-click reveal per title and full toggles in **Settings → Catalogs**). Suggested by [@XCLR8-4000](https://github.com/XCLR8-4000) in [#1](https://github.com/PSPackForge/pspackforge-releases/issues/1).
+- **Resizable PS4 `klog` Pop-Out Window**: Added **Pop Out** buttons to both the **Console & Storage** and **Payloads** `klog` panels to open a dedicated, freely resizable **PS4 klog Viewer** window with auto-refresh (`2s`/`5s`), line filtering, word wrap, auto-scroll, always-on-top pinning, and one-click copy.
+
+### Improved
+- **ElNino PS5 `14.40` & `14.42` Support**: Updated **ElNino** firmware detection and labels to support **PS5 `14.00–14.42`** (`14.00`, `14.10`, `14.20`, `14.22`, `14.23`, `14.40` & `14.42`) and improved **Sync ElNino** so new upstream firmwares are picked up immediately from `supported.js`.
+- **Automatic Cover, Hero Art & Format Detection**: Catalog cards and game detail dialogs now lazily resolve missing PS4 (`CUSA`) and PS5 (`PPSA`) cover icons and full-bleed `pic0.webp` hero backgrounds, display accurate source badges (`Pegasus-DL`, `Jobee'sLair`, `Overdrive`, `BlackBox`), and automatically resolve `.binary` download extensions (`.rar`, `.zip`, `.7z`, `.pkg`, etc.) from file magic bytes upon completion.
+- **Archive & Link-Lock Password Hints**: Attached common passwords (`DLPSGAME.COM`, `pippo`, and `SuperPSX`/per-release passwords) directly to their matching mirrors with one-click **Copy** in the game details dialog, and added a searchable **Common Archive & Link-Lock Passwords** reference card in **Help & How-To**.
+
+### Fixed
+- **PS5 & PS4 Helper Stability & Security Hardening**: Improved on-console download cancellation and partial-file cleanup, tightened path safety (blocking mount-root deletion, double-slash bypasses, and self-nested folder copies), escaped job text in the helper web dashboard, and prevented local Stream & Install servers from lingering after failed transfers.
+- **Interactive File-Hoster Browser Capture**: Prevented verification windows for hosts like AkiraBox, 1Fichier, Filecrypt, MediaFire, and MEGA from closing prematurely before the page finishes loading.
+
+---
+
 ## [0.4.2] — 2026-12-23
 
 ### Improved

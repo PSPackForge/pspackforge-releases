@@ -92,11 +92,13 @@ PSPackForge is an independent, clean-room implementation written from scratch th
 - **BlackBox** by D3ATHLY — [github.com/D3ATHLY/blackbox](https://github.com/D3ATHLY/blackbox) — Automated PS5/PS4 catalog feed (`catalogue-v2.json`)
 - **Overdrive** by MyLuxy — [github.com/MyLuxy/overdrive](https://github.com/MyLuxy/overdrive) — Open-source PS5/PS4 game catalog feed & `64 KiB` exFAT packaging layout
 - **Pegasus-DL** by pegasus-ps5 — [github.com/pegasus-ps5/pegasus-dl](https://github.com/pegasus-ps5/pegasus-dl) — Community PS5/PS4 catalog aggregator (`DLPS`, `Pippo .exFAT`, `PFS`, `evoX-CoreOS`, `ZER0GAME`, `Padrino`)
+- **PS4 FPKG Collection Catalog** by M3hmetSa1t — [github.com/M3hmetSa1t/pegasus-ps4-collection-catalog](https://github.com/M3hmetSa1t/pegasus-ps4-collection-catalog) — MIT-licensed Pegasus-DL PS4 FPKG catalog feed (`860+` English PS4 titles)
 - **Jobee'sLair** by JVK3R — [github.com/JVK3R/JobeesLair](https://github.com/JVK3R/JobeesLair) — Open-source PS5 Homebrew catalog feed (`homebrew.json`, 300+ apps, emulators & payloads)
 - **ShadowMount+** by Drakmor & PS5 Homebrew Community — [github.com/drakmor](https://github.com/drakmor) — Background auto-mounter & HTTP/JSON package install API
 - **PS5 Payload Manager** by itsPLK — [github.com/itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager) — Payload dashboard, process control & boot autoloader HTTP API (`pldmgr.elf`, port `8084`)
 - **PS5 WebKit Autoloader** by itsPLK — [github.com/itsPLK/ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) — Offline WebKit exploit & homescreen autoloader (PS5 `3.00–13.60`)
-- **ElNino** by BreadJS, Ascend & GK1899 — [github.com/BreadJS/elnino](https://github.com/BreadJS/elnino) — Upstream PS5 WebKit exploit chain (`14.00`, `14.10`, `14.20`, `14.22`, `14.23`) synced at runtime by PSPackForge's clean-room Rust host
+- **ElNino** by BreadJS, Ascend & GK1899 — [github.com/BreadJS/elnino](https://github.com/BreadJS/elnino) — Upstream PS5 WebKit exploit chain (`14.00`, `14.10`, `14.20`, `14.22`, `14.23`, `14.40`, `14.42`) synced at runtime by PSPackForge's clean-room Rust host
+- **WebKitty** by ArabPixel — [github.com/ArabPixel/WebKitty](https://github.com/ArabPixel/WebKitty) — Upstream PS4 WebKit exploit host (`4.50–5.07` & `6.00–14.04`) synced at runtime by PSPackForge's clean-room Rust host
 - **nanoDNS** by Drakmor — [github.com/drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) — On-console DNS Sony update blocker restoring safe internet access (`127.0.0.1`)
 - **elfldr & PS5 Payload SDK** by John Törnblom / ps5-payload-dev — [github.com/ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) — ELF payload loader (port `9021`) & open-source PS5 Payload SDK
 - **zftpd** by seregonwar — [github.com/seregonwar/zftpd](https://github.com/seregonwar/zftpd) — PS5 FTP server payload (default port `2120`)
