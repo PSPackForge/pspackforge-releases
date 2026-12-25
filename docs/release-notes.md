@@ -4,6 +4,17 @@ User-facing release highlights and improvements for **PSPackForge**.
 
 ---
 
+## [0.5.1] — 2026-12-24
+
+### Added
+- **ElNino Offline Cacher & PS5 Media-Tab App Installer (`PSPF00014` · Beta)**: Added clean-room offline HTML5 AppCache caching and one-click **ElNino Offline** Media-tab app tile installation directly inside **Jailbreak Host** (main tab and Pop-Out window) for **PS5 `14.00–14.42`** — complete with a stable `/app/index.html` launcher (**Run ElNino Jailbreak** + **Launch Payload Manager Only**), firmware-version gating, trailing cache-completeness verification, user-confirmed WebKit AppCache repair, local `file:/` payload launching, a copyable `/offline/` browser cache URL, and full attribution to **BreadJS/elnino** (synced at runtime and never bundled).
+
+### Improved
+- **In-App License Agreement, Legal Notices & Installer EULA**: Added `"licenseFile": "../LICENSE"` to desktop installer packaging (displaying the **PSPackForge Source-Available License** agreement on macOS DMG and Windows MSI/NSIS installers and embedding package license metadata on Linux) alongside a new searchable **License Agreement & Legal Notices** viewer directly inside the **About** dialog for reading or copying the full `LICENSE`, `NOTICE`, and `THIRD_PARTY_NOTICES.md` documents offline, plus bundled notice files and hardened Cargo packaging metadata.
+- **Dynamic Native Window Title Bar Theme Sync**: Main and pop-out windows (**Helper Jobs**, **Jailbreak Host**, and **PS4 klog**) now synchronize their native OS title bar appearance dynamically across **System**, **Light**, and **Dark** themes on macOS, Windows, and Linux.
+
+---
+
 ## [0.5.0] — 2026-12-24
 
 ### Added

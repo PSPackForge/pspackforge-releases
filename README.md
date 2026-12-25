@@ -100,7 +100,8 @@ PSPackForge is an independent, clean-room implementation written from scratch th
 - **ElNino** by BreadJS, Ascend & GK1899 — [github.com/BreadJS/elnino](https://github.com/BreadJS/elnino) — Upstream PS5 WebKit exploit chain (`14.00`, `14.10`, `14.20`, `14.22`, `14.23`, `14.40`, `14.42`) synced at runtime by PSPackForge's clean-room Rust host
 - **WebKitty** by ArabPixel — [github.com/ArabPixel/WebKitty](https://github.com/ArabPixel/WebKitty) — Upstream PS4 WebKit exploit host (`4.50–5.07` & `6.00–14.04`) synced at runtime by PSPackForge's clean-room Rust host
 - **nanoDNS** by Drakmor — [github.com/drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) — On-console DNS Sony update blocker restoring safe internet access (`127.0.0.1`)
-- **elfldr & PS5 Payload SDK** by John Törnblom / ps5-payload-dev — [github.com/ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) — ELF payload loader (port `9021`) & open-source PS5 Payload SDK
+- **elfldr & PS5 Payload SDK** by John Törnblom / ps5-payload-dev — [github.com/ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) — ELF payload loader (port `9021`) & open-source PS5 Payload SDK powering `PSPackForge-Helper.elf` and `PSPackForge-ElNino-Installer.elf`
+- **PS4 Payload SDK** by John Törnblom / ps4-payload-dev — [github.com/ps4-payload-dev/sdk](https://github.com/ps4-payload-dev/sdk) — Open-source PS4 Payload SDK powering `PSPackForge-Helper-PS4.elf`
 - **zftpd** by seregonwar — [github.com/seregonwar/zftpd](https://github.com/seregonwar/zftpd) — PS5 FTP server payload (default port `2120`)
 - **ftpsrv** by ps5-payload-dev — [github.com/ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) — PS5 Payload SDK FTP server (default port `2121`)
 - **etaHEN** by etaHEN Team — [github.com/etaHEN/etaHEN](https://github.com/etaHEN/etaHEN) — PS5 homebrew enabler & integrated FTP server (port `1337`)
@@ -118,6 +119,8 @@ PSPackForge does not host, bundle, or distribute copyrighted game files. It is b
 
 ## License & Copyright
 
-© 2026 [PSPackForge](https://pspackforge.com/) · [Enyutech LLC](https://enyutech.com/). All rights reserved.
+© 2026 [PSPackForge](https://pspackforge.com/) · [Enyutech LLC](https://enyutech.com/). All rights reserved. Created by [David Rodriguez](https://github.com/davidsaulrodriguez).
 
-PSPackForge is **Source-Available** under [`LICENSE`](LICENSE): you may view the code, build/run it for personal non-commercial use and testing, and submit pull requests back to this repository. **You may not distribute forks, reuse any part of the codebase, or use it in any commercial product without prior written permission from PSPackForge and proper attribution.**
+PSPackForge is **Source-Available** under [`LICENSE`](LICENSE) (see also [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)): you may view the code, build/run it for personal non-commercial use and testing, and submit pull requests back to this repository. **You may not distribute forks, reuse any part of the codebase, or use it in any commercial product without prior written permission from Enyutech LLC and proper attribution.**
+
+**Trademarks:** "PSPackForge", `pspackforge.com`, `payloads.pspackforge.com`, "Enyutech", and the PSPackForge logos/artwork are trademarks and proprietary brand assets of Enyutech LLC. No trademark license is granted except as required for factual attribution.
