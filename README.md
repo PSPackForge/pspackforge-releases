@@ -1,7 +1,13 @@
 <p align="center">
-  <img src="./src/assets/pspackforge-console-forge.svg" width="128" alt="PSPackForge logo" />
+  <img src="./assets/pspackforge-logo.svg" width="128" alt="PSPackForge logo" />
 </p>
 <h1 align="center">PSPackForge</h1>
+<p align="center">
+  <a href="https://pspackforge.com/downloads"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpspackforge.com%2Fupdates%2Flatest.json&query=%24.version&prefix=v&label=PSPackForge&color=06B6D4&style=flat-square" alt="PSPackForge latest version" /></a>
+  <a href="https://payloads.pspackforge.com"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpspackforge.com%2Fdownloads%2Flatest%2Fpspackforge-helper.json&query=%24.version&label=PSPF%20Helper&color=4F46E5&style=flat-square" alt="PSPF Helper latest version" /></a>
+  <a href="https://pspackforge.com/downloads"><img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-0F172A?style=flat-square" alt="Supported platforms" /></a>
+  <a href="https://pspackforge.com"><img src="https://img.shields.io/badge/website-pspackforge.com-059669?style=flat-square" alt="pspackforge.com" /></a>
+</p>
 <p align="center">
   All-in-one PS5/PS4 package catalog, Workshop converter &amp; fake <code>.pkg</code> builder, multi-PS5 console manager, Payload Manager / <code>elfldr</code> controller, and remote PS5 File Manager.<br>
   Supports <b>macOS (Apple Silicon &amp; Intel)</b>, <b>Windows</b>, and <b>Linux</b>.
