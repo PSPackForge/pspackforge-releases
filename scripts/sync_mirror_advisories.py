@@ -145,7 +145,16 @@ def normalize_mirror_flag_key(raw_url: str) -> str:
 def normalize_reason_id(raw_reason: str | None) -> str:
     if not raw_reason:
         return "dead"
-    return REASON_LABEL_TO_ID.get(raw_reason.strip().lower(), "dead")
+    lower = raw_reason.strip().lower()
+    if lower in REASON_LABEL_TO_ID:
+        return REASON_LABEL_TO_ID[lower]
+    if any(tok in lower for tok in ("ad redirect", "fake button", "redirect", "popup", "ads")):
+        return "ad_redirect"
+    if any(tok in lower for tok in ("wrong", "fake file", "corrupt", "mismatch", "malware")):
+        return "wrong_file"
+    if any(tok in lower for tok in ("login", "region", "paywall", "blocked", "auth", "401", "403")):
+        return "access_blocked"
+    return "dead"
 
 
 def parse_dead_link_issue_body(body: str | None) -> dict[str, str]:

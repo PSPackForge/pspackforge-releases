@@ -7,6 +7,7 @@ from sync_mirror_advisories import (
     extract_merged_reporters_from_comments,
     is_safe_probe_url,
     normalize_mirror_flag_key,
+    normalize_reason_id,
     parse_dead_link_issue_body,
     sanitize_mirror_url,
 )
@@ -56,6 +57,17 @@ class TestMirrorAdvisoriesSync(unittest.TestCase):
         self.assertEqual(parsed_md["provider"], "Archive.org")
         self.assertEqual(parsed_md["url"], "https://archive.org/download/bg3/game.ffpfsc")
         self.assertEqual(parsed_md["reason"], "Dead / removed")
+
+    def test_normalize_reason_id_handles_canonical_and_free_text_inputs(self) -> None:
+        self.assertEqual(normalize_reason_id("Dead / removed"), "dead")
+        self.assertEqual(normalize_reason_id("Ad redirect / fake buttons"), "ad_redirect")
+        self.assertEqual(normalize_reason_id("Wrong or fake file"), "wrong_file")
+        self.assertEqual(normalize_reason_id("Login / region blocked"), "access_blocked")
+        self.assertEqual(normalize_reason_id("fake download buttons & redirect"), "ad_redirect")
+        self.assertEqual(normalize_reason_id("corrupt archive / wrong file"), "wrong_file")
+        self.assertEqual(normalize_reason_id("login required (HTTP 403)"), "access_blocked")
+        self.assertEqual(normalize_reason_id("404 removed"), "dead")
+        self.assertEqual(normalize_reason_id(None), "dead")
 
     def test_safe_probe_allowlist_blocks_private_ips_and_unknown_hosts(self) -> None:
         self.assertTrue(is_safe_probe_url("https://archive.org/download/test/game.pkg"))
